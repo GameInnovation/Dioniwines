@@ -1,0 +1,17 @@
+{% load gallery %}
+{% wine_gallery_rows as gallery_rows %}
+<section class="section-meals" id="wine-gallery" aria-label="{{ gallery_label }}">
+  {% for row in gallery_rows %}
+    <ul class="meals-showcase clearfix">
+      {% for item in row %}
+        <li>
+          <figure class="meal-photo">
+            <img src="{{ item.image.url }}" alt="{{ item.title|default:gallery_label }}" loading="lazy">
+          </figure>
+        </li>
+      {% endfor %}
+    </ul>
+  {% empty %}
+    <p class="gallery-empty">{{ gallery_empty }}</p>
+  {% endfor %}
+</section>

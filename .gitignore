@@ -1,0 +1,38 @@
+# Local secrets and settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Runtime state and customer data
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.db
+/media/
+/staticfiles/
+/data/
+*.log
+*.zip
+*.bak
+
+# Environments, cache and editor files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
