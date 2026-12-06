@@ -1,5 +1,12 @@
 # DioniWines
 
+## Live Demo
+
+- [English version](https://dioniwines.eu.pythonanywhere.com/)
+- [Greek version](https://dioniwines.eu.pythonanywhere.com/greek/)
+
+The live demo is hosted on PythonAnywhere and runs with a fully functional Django backend and persistent SQLite storage.
+
 I built DioniWines as a bilingual Django portfolio project for a fictional wine business. It combines a responsive product site with account management, image uploads, feedback, and a complete workflow for submitting and reviewing sample orders.
 
 ## Features
@@ -60,7 +67,7 @@ I manage English and Greek city captions in their respective **City details** se
 
 ## Demo and deployment
 
-The demo is runnable locally. The app-concept badges are graphics for the portfolio. Order submission demonstrates the workflow without processing sales or payments, and the contact form illustrates the interaction without sending a message. I keep real customer data and shared administrator credentials out of the demo.
+The demo is available online and can also be run locally. The app-concept badges are graphics for the portfolio. Order submission demonstrates the workflow without processing sales or payments, and the contact form illustrates the interaction without sending a message. I keep real customer data and shared administrator credentials out of the demo.
 
 See [deployment instructions](docs/deployment.md) for running Django with PostgreSQL and persistent media.
 
