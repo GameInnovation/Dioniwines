@@ -1017,3 +1017,16 @@ section[id] { scroll-margin-top: 85px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Mobile menu hover fix */
+a.mobile-nav-icon,
+a.mobile-nav-icon-2 {
+    border-bottom: 2px solid transparent;
+}
+
+a.mobile-nav-icon:hover,
+a.mobile-nav-icon-2:hover,
+a.mobile-nav-icon:focus-visible,
+a.mobile-nav-icon-2:focus-visible {
+    border-bottom-color: #e67e22;
+}
